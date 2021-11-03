@@ -7,7 +7,6 @@ Le client étant souvent sur chantier est primordial que l'application puisse ê
 
 ## Besoin du client : 
 
-* Gestion utilisateurs 
 * Gestion Clients
 * Gestion des Projets
 * Gestion Matériel 
@@ -16,6 +15,7 @@ Le client étant souvent sur chantier est primordial que l'application puisse ê
 * Gestion du personnel 
 * Gestion Devis
 * Gestion Factures
+* Gestion utilisateurs 
 
 
 
