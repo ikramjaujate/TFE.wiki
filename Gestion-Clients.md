@@ -1,2 +1,77 @@
-### Gestion des clients
+# Gestion des clients
+
+Un client englobe l'ensemble des personnes physiques avec ou sans numéro de TVA ainsi que les societés.
+ 
+## Fonctionnalités sous forme de User Stories
+
+### **CLI-1 :** `Consultation client`
+
+#### 🔐 : ADMIN, SEC 
+
+> En tant qu’utilisateur je souhaite pouvoir consulter la liste des clients actuels sous forme d’une tableau afin de pouvoir rapidement consulter les informations de ceux-ci. 
+
+#### 📌 Preconditions 
+
+- **Technical:**
+  - La table `Person` doit exister dans la DB.
+  - La table `Company` doit exister dans la DB.
+  - La table `Address` doit exister dans la DB.
+
+- **Logique:**
+  - /
+
+#### 📋 Détail 
+
+L'onglet Client redirige l'utilisateur vers cette page. Celle-ci reprend  l'ensemble des clients récupérés depuis la base de données (voir requête API) sous forme d'un tableau. Ce tableau affichera les informations suivante : 
+
+- `DisplayName`
+- `E-mail`
+- `Phone`
+- `TVA number`
+
+Dans le tableau, l'utilisateur peut distinguer si le client est une personne physique ou une société.
+Le tableau doit contenir un système de pagination. L'utilisateur doit pouvoir afficher entre 10/20 éléments par page.
+
+#### 🔓 Critères de validation 
+
+
+
+#### ⚠️ Points d'attention 
+
+Si aucune client ne se trouve dans la base de données, un message indique qu'aucun client n'a été trouvé.
+⏲ En attendant que les données chargent , un spinner est affiché.
+
+
+### **CLI-2 :** `Ajouter client`
+
+#### 🔐 : ADMIN, SEC 
+
+> En tant qu’utilisateur je souhaite pouvoir ajouter un nouveau client afin de faire croître ma liste de clients et de garder toutes ses informations dans mon système.
+
+
+### **CLI-3 :** `Modification client`
+
+#### 🔐 : ADMIN, SEC 
+
+> En tant qu’utilisateur je souhaite pouvoir modifier les données d'un client afin de maintenir à jour les données de ce dernier.
+
+### **CLI-4 :** `Suppression client`
+
+#### 🔐 : ADMIN 
+
+> En tant qu’utilisateur je souhaite pouvoir supprimer les données d'un client afin de ne pas garder des informations obsolètes dans le système.
+
+### **CLI-5 :** `Rechercher un client`
+
+#### 🔐 : ADMIN, SEC 
+
+> En tant qu’utilisateur je souhaite pouvoir rechercher un client afin de le retrouver facilement.
+
+### **CLI-6 :** `Trier la liste des clients`
+
+#### 🔐 : ADMIN, SEC 
+
+> En tant qu’utilisateur je souhaite pouvoir trier les clients sur base de certains critères afin de retrouver les clients plus facilement. 
+
+
 
