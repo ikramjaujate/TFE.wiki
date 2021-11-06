@@ -61,6 +61,16 @@ Si aucune client ne se trouve dans la base de données, un message indique qu'au
 
 > En tant qu’utilisateur je souhaite pouvoir supprimer les données d'un client afin de ne pas garder des informations obsolètes dans le système.
 
+#### ⚠️ Points d'attention 
+
+Lors de la suppression d'un client, plusieurs cas sont envisageables : 
+
+1) Existe des éléments associé à celui-ci tels que :
+   - Société
+   - Société
+
+
+
 ### **CLI-5 :** `Rechercher un client`
 
 #### 🔐 : ADMIN, SEC 
