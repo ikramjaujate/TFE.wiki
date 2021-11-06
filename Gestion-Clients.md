@@ -67,8 +67,8 @@ Lors de la suppression d'un client, plusieurs cas sont envisageables :
 
 1) Existe des éléments associé à celui-ci tels que :
    - Société
-   - Société
-
+   - Devis
+   - Facture
 
 
 ### **CLI-5 :** `Rechercher un client`
