@@ -67,6 +67,7 @@ Le tableau doit contenir un système de pagination. L'utilisateur doit pouvoir a
 #### ⚠️ Points d'attention 
 
 Si aucune projet ne se trouve dans la base de données, un message indique qu'aucun projet n'a été trouvé.
+
 ⏲ En attendant que les données chargent , un spinner est affiché.
 
 ### **PRJ-2 :** `Consulter le détail d’un projet`
