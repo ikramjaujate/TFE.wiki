@@ -11,6 +11,26 @@ Un projet peut avoir plusieurs états :
    - Done ✅: Travail terminé ET facturation 
    - Closed 🔒 : Facture payé par le client
 
+## Flow des événements
+
+* Contact avec le client et état des lieux 
+  - `Pas de SYSTÈME D'INFORMATION`
+* Création d'un projet pour le dit client 
+  - `État du projet` : ⏮
+* Génération d'un devis sous forme de PDF
+  - `Enregistrement de celui-ci`
+* Signature du devis par le client 
+  - `Pas de SYSTÈME D'INFORMATION`
+* Changement du status du projet
+  - `État du projet` : 🆗
+* À la date X le projet démarre
+  - `État du projet` : ⏳
+* Travaux terminé
+  - `État du projet` : ✅
+* Génération d'une facture sous forme de PDF
+* Facture payée par le client
+  - `État du projet` : 🔒
+
 ### **PRJ-1 :** `Consulter la listes des projets`
 
 #### 🔐 : ADMIN, SEC 
