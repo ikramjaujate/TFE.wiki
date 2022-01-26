@@ -10,7 +10,9 @@ Un matériel sera associé à un ou plusieurs projets, en fonction du nombre d'u
 Un matériel peut avoir plusieurs états :
 
 Available ✅ : Matériel disponible et non utilisé dans un projet
+
 Warning ⚠️ : Matériel disponible en plusieurs unités mais déjà utilisé par un ou plusieurs projets
+
 Unavailable ❌ : Matériel non disponible
 
 > Si l'entreprise dispose de plusieurs unités pour un matériel spécifique, celui-ci apparaîtra toujours comme disponible mais avec un symbole d'attention.
