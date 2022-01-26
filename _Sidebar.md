@@ -13,5 +13,6 @@
 * <a href="https://github.com/ikramjaujate/TFE/wiki/Gestion-des-projets"> Gestion des Projets </a>
 * <a href="https://github.com/ikramjaujate/TFE/wiki/Gestion-Matériel"> Gestion du Matériel </a>
 
-### Choix technologiques
+### Choix
 * <a href="https://github.com/ikramjaujate/TFE/wiki/Méthodologie-Choisie"> Méthodologie choisie</a>
+* <a href="https://github.com/ikramjaujate/TFE/wiki/Technologies-choisies"> Technologies</a>
