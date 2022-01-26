@@ -5,10 +5,15 @@ Le matériel comprend tous les équipements appartenant à l'entreprise et/ou lo
 Un matériel sera associé à un ou plusieurs projets, en fonction du nombre d'unités de ce matériel dont dispose l'entreprise.
 
 
+### Différents états
 
-### Différents états que peut prendre un matériel
+Un matériel peut avoir plusieurs états :
 
-Si l'entreprise dispose de plusieurs unités pour un matériel spécifique, celui-ci apparaîtra toujours comme disponible mais avec un symbole d'attention.
+Available ✅ : Matériel disponible et non utilisé dans un projet
+Warning ⚠️ : Matériel disponible en plusieurs unités mais déjà utilisé par un ou plusieurs projets
+Unavailable ❌ : Matériel non disponible
+
+> Si l'entreprise dispose de plusieurs unités pour un matériel spécifique, celui-ci apparaîtra toujours comme disponible mais avec un symbole d'attention.
 
 ### **MA-1 :** `Consulter la liste de matériel disponible`
 
@@ -27,12 +32,11 @@ Si l'entreprise dispose de plusieurs unités pour un matériel spécifique, celu
 
 #### 📋 Détail 
 
-L'onglet Matériel redirige l'utilisateur vers cette page. Celle-ci reprend l'ensemble des matériaux disponibles et utilisables récupérés depuis la base de données (voir requête API) sous forme d'un tableau. Ce tableau affichera les informations suivante : 
+L'onglet Matériel redirige l'utilisateur vers cette page. Celle-ci reprend l'ensemble du matériel disponibles et utilisables récupérés depuis la base de données (voir requête API) sous forme d'un tableau. Ce tableau affichera les informations suivante : 
 
 - `nom`
 - `quantite`
 - `statut`
-
 
 Dans ce tableau, l'utilisateur peut distinguer le type de matériel, combien d'unités sont disponibles. Si un matériel est utilisé par un projet et, par conséquent, plus disponible, il sera mis dans un status 'INDISPONIBLE'
 
@@ -41,62 +45,70 @@ Le tableau doit contenir un système de pagination. L'utilisateur doit pouvoir a
 #### 🔓 Critères de validation 
 
 
-
 #### ⚠️ Points d'attention 
 
-Si aucune projet ne se trouve dans la base de données, un message indique qu'aucun projet n'a été trouvé.
+Si aucun matériel ne se trouve dans la base de données, un message indique qu'aucun matériel n'a été trouvé.
 
 ⏲ En attendant que les données chargent , un spinner est affiché.
 
-### **PRJ-2 :** `Consulter le détail d’un projet`
+### **MA-2 :** `Consulter le détail d’un matériel`
 
 #### 🔐 : ADMIN, SEC 
 
-> En tant qu’utilisateur je souhaite pouvoir consulter le détail d’un projet en cours sous forme d’une tableau afin de retrouvé toutes les informations appartenant au projet.
+> En tant qu’utilisateur je souhaite pouvoir consulter le détail d’un matériau sous forme d’une tableau afin de retrouvé toutes les informations appartenant à ce dernier.
 
-### **PRJ-3 :** `Rechercher un projet`
+#### ⚠️ Points d'attention 
 
-#### 🔐 : ADMIN, SEC 
+Si le matériel est déjà utilisé par un autre projet, une liste déroulante s'affichera contenant la liste du/des projets qui utilisent actuellement le matériau.
 
-> En tant qu’utilisateur je souhaite pouvoir rechercher un projet en concret afin de le retrouver facilement.
+⏲ En attendant que les données chargent , un spinner est affiché.
 
-
-### **PRJ-4 :** `Filtrer un projet`
-
-#### 🔐 : ADMIN, SEC 
-
-> En tant qu’utilisateur je souhaite pouvoir filtrer les projets sur base de certains critères afin de retrouver les projets plus facilement. 
-
-Les critères pour le trie des projets sont : 
-  - `Satus`
-  - `Client`
-  - `Date`
-  - `...`
-
-
-### **PRJ-5 :** `Ajouter d’un projet`
+### **MA-3 :** `Rechercher d'un matériel`
 
 #### 🔐 : ADMIN, SEC 
 
-> En tant qu’utilisateur je souhaite pouvoir ajouter un nouveau projet afin de faire croître ma liste de projets et de garder toutes ses informations dans mon système.
+> En tant qu’utilisateur je souhaite pouvoir rechercher un matériau en concret afin de le retrouver facilement.
+
+### **MA-4 :** `Ajout d'un matériel à un projet`
+
+#### 🔐 : ADMIN, SEC 
+
+> En tant qu’utilisateur je souhaite pouvoir ajouter du matériel à un projet afin de l'associer à un projet en spécifique.
+
+#### ⚠️ Points d'attention 
+
+Un matériel peut être attribué à un projet si celui-ci a le statut 'Accepted' ou 'In Progress'.
+En outre, dans le cas où un matériel est déjà attribué et qu'il n'y a plus d'unités disponibles, il ne peut pas être ajouté au nouveau projet.
+
+### **MA-5 :** `Désaffecter un matériau d'un projet`
+
+#### 🔐 : ADMIN  
+
+> En tant qu’utilisateur je souhaite pouvoir désaffecter un matériau associé à un projet afin de rendre ce matériel à nouveau disponible dans la liste de matériel.
 
 #### ⚠️ Points d'attention 
 
 Un nouveau projet peut être ajouté à un client existant. Cependant, si le projet appartient à un nouveau client, ce dernier doit être ajouté au système d'information avant que le nouveau projet puisse être ajouté.
 
+Si un projet passe à un état 'Done', tous les matériaux seront automatiquement désaffectés du projet.
 
-### **PRJ-6 :** `Modifier le contenu d’un projet`
+### **MA-6 :** `Ajouter du matériel`
 
 #### 🔐 : ADMIN, SEC 
 
-> En tant qu’utilisateur je souhaite pouvoir trier les clients sur base de certains critères afin de retrouver les clients plus facilement. 
-
-### **PRJ-7 :** `Supprimer un projet`
-
-#### 🔐 : ADMIN
-
-> En tant qu’utilisateur je souhaite pouvoir supprimer les données d'un projets afin de ne pas garder des informations obsolètes dans le système.
+> En tant qu’utilisateur je souhaite pouvoir ajouter du matériel afin de faire croître ma liste de matériel disponible et de garder toutes ses informations dans mon système.
 
 #### ⚠️ Points d'attention 
 
+Un matériel peut être ajouté à un projet. Cependant, si le matériel appartient à un nouveau projet, ce dernier doit être ajouté au système d'information avant que le matériel puisse être ajouté.
+
+### **MA-7 :** `Supprimer du matériel`
+
+#### 🔐 : ADMIN
+
+> En tant qu’utilisateur je souhaite pouvoir supprimer du matériel et ses données afin de ne pas garder des informations obsolètes dans le système.
+
+#### ⚠️ Points d'attention 
+
+Un matériel supprimé et qui a été précédemment utilisé par un ou plusieurs projets ne peut pas être supprimé, car il peut y avoir des éléments qui lui sont associés, comme un devis ou une facture.
 
