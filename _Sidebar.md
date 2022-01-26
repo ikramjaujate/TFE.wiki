@@ -12,3 +12,6 @@
 * <a href="https://github.com/ikramjaujate/TFE/wiki/Gestion-Clients"> Gestion des Clients </a>
 * <a href="https://github.com/ikramjaujate/TFE/wiki/Gestion-des-projets"> Gestion des Projets </a>
 * <a href="https://github.com/ikramjaujate/TFE/wiki/Gestion-Matériel"> Gestion du Matériel </a>
+
+### Choix technologiques
+* <a href="https://github.com/ikramjaujate/TFE/wiki/Méthodologie-Choisie"> Méthodologie choisie</a>
