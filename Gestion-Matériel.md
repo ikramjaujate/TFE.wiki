@@ -2,10 +2,13 @@
 
 Le matériel comprend tous les équipements appartenant à l'entreprise et/ou loués par cette dernière.
 
+Un matériel sera associé à un ou plusieurs projets, en fonction du nombre d'unités de ce matériel dont dispose l'entreprise.
 
-Si l'entreprise dispose de plusieurs unités pour un matériel spécifique, celui-ci apparaîtra toujours comme disponible mais avec un symbole d'attention.
+
 
 ### Différents états que peut prendre un matériel
+
+Si l'entreprise dispose de plusieurs unités pour un matériel spécifique, celui-ci apparaîtra toujours comme disponible mais avec un symbole d'attention.
 
 ### **MA-1 :** `Consulter la liste de matériel disponible`
 
