@@ -34,6 +34,21 @@ Le tableau doit contenir un système de pagination. L'utilisateur doit pouvoir a
 
 #### 🔓 Critères de validation 
 
+```json
+method  : GET
+url     : /api/client?show=0-30
+```
+
+Récupération de toutes les informations personnelles sur tous les clients disponibles dans la base de données
+
+> ⏲ En attendant les données, un spinner est affiché.
+
+✅ Si la requête est correcte, alors les données seront affichés<br/>
+❌ Si la requête est erronée, alors un [[message d'erreur|]] sera affiché en haut à droite de l'écran.
+
+S'il existe plus de 30 clients, des petites flèches en dessous du tableau permettent de charger les 30 clients suivants.
+
+
 
 
 #### ⚠️ Points d'attention 
