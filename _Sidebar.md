@@ -3,6 +3,9 @@
 * <a href="https://github.com/ikramjaujate/TFE/wiki/Description-du-projet"> Description du projet </a>
 * <a href="https://clockify.me/tracker"> Gestionnaire de temps </a>
 
+### Planning TFE
+* <a href="https://github.com/ikramjaujate/TFE/wiki/Planning-TFE"> Planning TFE </a>
+
 
 ### Besoin du client
 * <a href="https://github.com/ikramjaujate/TFE/wiki/Identification-des-rôles"> Identification des rôles </a>
