@@ -34,9 +34,17 @@ Le tableau doit contenir un système de pagination. L'utilisateur doit pouvoir a
 
 #### 🔓 Critères de validation 
 
+[] L'utilisateur peut consulter la table reprenant tous les clients 
+[] Chaque ligne ne correspond qu'un un seul client
+[] Si aucun client n'existe, l'utilisateur verra un message indiquant qu'aucun client n'a été trouvé
+
+#### 📤 API 
+
+Voici un exemple de l'API pour cette US : 
+
 ```json
 method  : GET
-url     : /api/client?show=0-30
+url     : /api/client?show=0-10
 ```
 
 Récupération de toutes les informations personnelles sur tous les clients disponibles dans la base de données
@@ -46,22 +54,45 @@ Récupération de toutes les informations personnelles sur tous les clients disp
 ✅ Si la requête est correcte, alors les données seront affichés<br/>
 ❌ Si la requête est erronée, alors un [[message d'erreur|]] sera affiché en haut à droite de l'écran.
 
-S'il existe plus de 30 clients, des petites flèches en dessous du tableau permettent de charger les 30 clients suivants.
-
-
-
+S'il existe plus de 10 clients, des petites flèches en dessous du tableau permettent de charger les 10 clients suivants.
 
 #### ⚠️ Points d'attention 
 
-Si aucune client ne se trouve dans la base de données, un message indique qu'aucun client n'a été trouvé.
-⏲ En attendant que les données chargent , un spinner est affiché.
+Si aucun client ne se trouve dans la base de données, un message indique qu'aucun client n'a été trouvé.
 
+⏲ En attendant que les données chargent , un spinner est affiché.
 
 ### **CLI-2 :** `Ajouter client`
 
 #### 🔐 : ADMIN, SEC 
 
 > En tant qu’utilisateur je souhaite pouvoir ajouter un nouveau client afin de faire croître ma liste de clients et de garder toutes ses informations dans mon système.
+
+#### ⚠️ Points d'attention 
+
+Si un client a déjà été enregistré avec le même prénom, le même nom et éventuellement le même numéro de TVA, il ne peut pas être ajouté à nouveau.
+
+#### 📤 API 
+
+Voici un exemple de l'API pour cette US : 
+
+```json
+method  : POST
+url     : /api/client
+body : 
+{
+  "DisplayName" : "...name...",
+  "email" : "...email...",
+  "..."
+}
+```
+
+Récupération de toutes les informations personnelles sur tous les clients disponibles dans la base de données
+
+> ⏲ En attendant les données, un spinner est affiché.
+
+✅ Si la requête est correcte, alors un message de validation sera affiché en haut à droite de la page indiquant que l'utilisateur a correctement été ajouté <br/>
+❌ Si la requête est erronée, la nouvelle donnée ne sera pas ajoutée dans la base de données et un [[message d'erreur|]] sera affiché en haut à droite de l'écran.
 
 
 ### **CLI-3 :** `Modification client`
@@ -85,7 +116,6 @@ Lors de la suppression d'un client, plusieurs cas sont envisageables :
    - Devis
    - Facture
 
-
 ### **CLI-5 :** `Rechercher un client`
 
 #### 🔐 : ADMIN, SEC 
@@ -99,4 +129,4 @@ Lors de la suppression d'un client, plusieurs cas sont envisageables :
 > En tant qu’utilisateur je souhaite pouvoir trier les clients sur base de certains critères afin de retrouver les clients plus facilement. 
 
 
-
+⚠️ **Les routes API sont susceptibles d'être modifiées au cours de l'implémentation du projet. **
