@@ -92,4 +92,4 @@ La facture sera visible sous forme d'un document PDF sur le navigateur web.
 
 > En tant qu’utilisateur je souhaite pouvoir trier les factures sur base de certains critères afin de retrouver les factures plus facilement. 
 
-⚠️ **Les routes API sont susceptibles d'être modifiées au cours de l'implémentation du projet. **
+⚠️ **Les routes API sont susceptibles d'être modifiées au cours de l'implémentation du projet.**
