@@ -129,4 +129,4 @@ Lors de la suppression d'un client, plusieurs cas sont envisageables :
 > En tant qu’utilisateur je souhaite pouvoir trier les clients sur base de certains critères afin de retrouver les clients plus facilement. 
 
 
-⚠️ **Les routes API sont susceptibles d'être modifiées au cours de l'implémentation du projet. **
+⚠️ **Les routes API sont susceptibles d'être modifiées au cours de l'implémentation du projet.**
