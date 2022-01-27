@@ -87,7 +87,7 @@ body :
 }
 ```
 
-Récupération de toutes les informations personnelles sur tous les clients disponibles dans la base de données
+Ajout de toutes les informations personnelles concernant le nouveau client dans la base de données
 
 > ⏲ En attendant les données, un spinner est affiché.
 
