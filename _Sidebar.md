@@ -2,7 +2,7 @@
 ### Élement projet
 * <a href="https://github.com/ikramjaujate/TFE/wiki/Description-du-projet"> Description du projet </a>
 * <a href="https://clockify.me/tracker"> Gestionnaire de temps </a>
-* <a href="https://clockify.me/tracker"> Trello </a>
+* <a href="https://trello.com/b/RX6ikrFe/tfe"> Trello </a>
 
 ### Planning TFE
 * <a href="https://github.com/ikramjaujate/TFE/wiki/Planning-TFE"> Planning TFE </a>
