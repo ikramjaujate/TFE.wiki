@@ -99,9 +99,11 @@ Dans le but de visualiser l'avancement du projet, ici vous pouvez retrouver les 
 - [ ] Développement 
    - [X] Configuration VPS et sécurisation
    - [ ] Schéma DB
-   - [ ] Mise en place du backend
-   - [ ] Mise en place du frontend
+   - [X] Mise en place du backend (installation)
+   - [X] Mise en place du frontend (installation)
    - [X] Mise en place déploiement automatique
+
       > Au niveau du déploiement automatique, [ici](https://github.com/ikramjaujate/TFE/wiki/Déploiment-automatique) vous trouverez le détails à propos de celui-ci. 
+
    - [ ] Implémentation des US
    - [ ] Sécurité et GDPR  
