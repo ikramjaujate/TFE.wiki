@@ -80,13 +80,13 @@ La facture sera visible sous forme d'un document PDF sur le navigateur web.
 
 > En tant qu’utilisateur je souhaite pouvoir télécharger une facture sous forme PDF afin de l'enregistrer en local sur mon PC.
 
-### ** FA-4 :** `Recherche une facture`
+### **FA-4 :** `Recherche une facture`
 
 #### 🔐 : ADMIN, SEC 
 
 > En tant qu’utilisateur je souhaite pouvoir rechercher une facture sur base de certains critères afin de la retrouver facilement.
 
-### **CLI-6 :** `Trier la liste des factures`
+### **FA-5 :** `Trier la liste des factures`
 
 #### 🔐 : ADMIN, SEC 
 
