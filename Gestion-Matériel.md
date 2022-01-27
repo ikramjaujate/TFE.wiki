@@ -120,3 +120,4 @@ Un matériel peut être ajouté à un projet. Cependant, si le matériel apparti
 
 Un matériel supprimé et qui a été précédemment utilisé par un ou plusieurs projets ne peut pas être supprimé, car il peut y avoir des éléments qui lui sont associés, comme un devis ou une facture.
 
+⚠️ **Les routes API sont susceptibles d'être modifiées au cours de l'implémentation du projet.**
