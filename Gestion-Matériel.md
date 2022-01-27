@@ -1,4 +1,4 @@
-# Gestion des matériaux
+# Gestion du matériel
 
 Le matériel comprend tous les équipements appartenant à l'entreprise et/ou loués par cette dernière.
 
