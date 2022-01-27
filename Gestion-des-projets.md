@@ -99,7 +99,6 @@ Les critères pour le trie des projets sont :
   - `Date`
   - `...`
 
-
 ### **PRJ-5 :** `Ajouter d’un projet`
 
 #### 🔐 : ADMIN, SEC 
