@@ -1,3 +1,5 @@
+# Gestion du personnel
+
 Le personnel englobe de l'ensemble des employés / ensemble de personnes physiques, avec des fonctions différentes et qui peuvent être attribués à un ou plusieurs projets.
 
 Un employé peut être affecté à un seul projet au maximum, sauf dans le cas des peintres qui peuvent être affectés à plusieurs projets.
@@ -136,7 +138,6 @@ body    :
 
 #### ⚠️ Points d'attention 
 
-# Gestion du personnel
 
 Dans le cas où un employé est affecté à un projet dont l'état est `In Progress`, l'employé ne pourra en aucun cas être supprimé.
 
