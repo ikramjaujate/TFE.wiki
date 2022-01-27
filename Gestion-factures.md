@@ -27,9 +27,9 @@ Le tableau doit contenir un système de pagination. L'utilisateur doit pouvoir a
 
 #### 🔓 Critères de validation 
 
-[] L'utilisateur peut consulter la table reprenant toutes les factures 
-[] Chaque ligne ne correspond qu'un un seul facture
-[] Si aucune facture n'existe, l'utilisateur verra un message indiquant qu'aucune facture n'a été trouvé
+- [ ] L'utilisateur peut consulter la table reprenant toutes les factures 
+- [ ] Chaque ligne ne correspond qu'un un seul facture
+- [ ] Si aucune facture n'existe, l'utilisateur verra un message indiquant qu'aucune facture n'a été trouvé
 
 #### 📤 API 
 
