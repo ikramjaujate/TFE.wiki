@@ -82,7 +82,7 @@ Si aucun employé ne se trouve dans la base de données, un message indique qu'a
 
 ⏲ En attendant que les données chargent , un spinner est affiché.
 
-### ** PE-2 :** `Ajouter employé`
+### **PE-2 :** `Ajouter employé`
 
 #### 🔐 : ADMIN, SEC 
 
@@ -111,7 +111,7 @@ Récupération de toutes les informations personnelles sur tous le personnel dis
 ✅ Si la requête est correcte, alors un message de validation sera affiché en haut à droite de la page indiquant que l'employé a correctement été ajouté <br/>
 ❌ Si la requête est erronée, la nouvelle donnée ne sera pas ajoutée dans la base de données et un [[message d'erreur|]] sera affiché en haut à droite de l'écran.
 
-### ** PE-3 :** `Modification d'un employé`
+### **PE-3 :** `Modification d'un employé`
 
 #### 🔐 : ADMIN, SEC 
 
@@ -121,7 +121,7 @@ Récupération de toutes les informations personnelles sur tous le personnel dis
 
 La seule chose qui peut être modifiée en tant que donnée d'un employé est son numéro de téléphone.
 
-### ** PE-4 :** `Suppression d'un employé`
+### **PE-4 :** `Suppression d'un employé`
 
 #### 🔐 : ADMIN, SEC
 
@@ -143,13 +143,13 @@ Dans le cas où un employé est affecté à un projet dont l'état est `In Progr
 
 > L'employé doit être désaffecté du projet sur lequel il travaille.
 
-### ** PE-5 :** `Rechercher un employé en particulier`
+### **PE-5 :** `Rechercher un employé en particulier`
 
 #### 🔐 : ADMIN, SEC 
 
 > En tant qu’utilisateur je souhaite pouvoir rechercher un employé afin de le retrouver facilement.
 
-### ** PE-6 :** `Trier la liste du personnel`
+### **PE-6 :** `Trier la liste du personnel`
 
 #### 🔐 : ADMIN, SEC 
 
