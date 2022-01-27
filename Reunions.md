@@ -1,3 +1,6 @@
+# Réunions
+
+Les réunions avec le client auront lieu toutes les 2 semaines.
 
 ## Première réunion : 24/10/2021
 
