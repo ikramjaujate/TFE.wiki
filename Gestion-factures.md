@@ -1,6 +1,6 @@
 # Gestion des factures
 
-Une facture ne peut être générée qu'à la fin d'un projet.
+Une facture ne peut être générée que lorsque le projet passe à un état `Done`.
  
 ## Fonctionnalités sous forme de User Stories
 
