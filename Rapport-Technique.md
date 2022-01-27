@@ -48,16 +48,19 @@ Pour l’organisation des tâches à effectuer pour chaque sprint, j’utilisera
 
 Cette méthodologie de travail permet donc de ne pas définir certaines user stories qui ne seront peut-être jamais mises en place.
 
-### User stories détaillées 
 
-- [X] [Gestion des clients](https://github.com/ikramjaujate/TFE/wiki/Gestion-Clients)
-- [X] [Gestion des Projets](https://github.com/ikramjaujate/TFE/wiki/Gestion-des-projets)
-- [X] [Gestion du Matériel](https://github.com/ikramjaujate/TFE/wiki/Gestion-Matériel)
-- [X] [Gestion du personnel](https://github.com/ikramjaujate/TFE/wiki/Gestion-du-personnel)
-- [ ] [Gestion Devis](https://github.com/ikramjaujate/TFE/wiki/Gestion-factures)
-- [ ] [Gestion Stock](https://github.com/ikramjaujate/TFE/wiki/Gestion-factures)
+### Gitflow
 
-Au niveau des réunions avec le client, [ici](https://github.com/ikramjaujate/TFE/wiki/Reunions) vous trouverez le détails de ces dernières.
+J'ai décidé de travailler avec le gitflow par branche qui me permettra d'avoir une division au niveau des fonctionnalités qui seront crées lors du projet.
+
+- une branche 'develop' qui correspond à la branche 'master' du 'github-flow'
+- les releases sont préparées sur une branche spécifique (fusion depuis la branche 'develop' jusqu'à ce que la release soit validée)
+- lorsqu'une release est prête, elle est fusionnée sur la branche 'master'
+
+
+![Schéma GitFlow](https://wac-cdn.atlassian.com/dam/jcr:34c86360-8dea-4be4-92f7-6597d4d5bfae/02%20Feature%20branches.svg?cdnVersion=182)
+
+
 
 ## Planification
 
@@ -69,3 +72,35 @@ Nous pouvons voir sur ce planning que les samedis et dimanches n'apparaissent pa
 
 > L'horaire de travail pendant le weekend pourrait varier, j'ai décidé de ne pas les inclure dans le planning.
 
+## État d'avancement
+
+Dans le but de visualiser l'avancement du projet, ici vous pouvez retrouver les différents étapes réalisées : 
+
+ - [X] Description du client
+ - [X] Contact avec le client
+   > Au niveau des réunions avec le client, [ici](https://github.com/ikramjaujate/TFE/wiki/Reunions) vous trouverez le détails de ces dernières.
+ - [X] Description du projet
+ - [X] Choix technologique
+   > Au niveau des technologies choisies, [ici](https://github.com/ikramjaujate/TFE/wiki/Technologies-choisies) vous trouverez le détails de ces dernières.
+ 
+ - [X] Description des US stories
+   - [X] [Gestion des clients](https://github.com/ikramjaujate/TFE/wiki/Gestion-Clients)
+   - [X] [Gestion des Projets](https://github.com/ikramjaujate/TFE/wiki/Gestion-des-projets)
+   - [X] [Gestion du Matériel](https://github.com/ikramjaujate/TFE/wiki/Gestion-Matériel)
+   - [X] [Gestion du personnel](https://github.com/ikramjaujate/TFE/wiki/Gestion-du-personnel)
+   - [ ] [Gestion Devis](https://github.com/ikramjaujate/TFE/wiki/Gestion-factures)
+   - [ ] [Gestion Stock](https://github.com/ikramjaujate/TFE/wiki/Gestion-factures)
+
+ - [X] Espaces de travail pour faciliter la gestion du projet
+   - [X] [Github](https://github.com/ikramjaujate/TFE)
+   - [X] [Clockify](https://clockify.me/tracker)
+   - [X] [Trello](https://trello.com/b/RX6ikrFe/tfe)
+
+- [ ] Développement 
+   - [X] Configuration VPS et sécurisation
+   - [ ] Schéma DB
+   - [ ] Mise en place du backend
+   - [ ] Mise en place du frontend
+   - [ ] Mise en place déploiement   
+   - [ ] Implémentation des US
+   - [ ] Sécurité et GDPR  
