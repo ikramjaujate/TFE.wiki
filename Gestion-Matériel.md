@@ -115,11 +115,6 @@ En outre, dans le cas où un matériel est déjà attribué et qu'il n'y a plus 
 
 > En tant qu’utilisateur je souhaite pouvoir désaffecter un matériau associé à un projet afin de rendre ce matériel à nouveau disponible dans la liste de matériel.
 
-#### ⚠️ Points d'attention 
-
-Un nouveau projet peut être ajouté à un client existant. Cependant, si le projet appartient à un nouveau client, ce dernier doit être ajouté au système d'information avant que le nouveau projet puisse être ajouté.
-
-Si un projet passe à un état 'Done', tous les matériaux seront automatiquement désaffectés du projet.
 
 ### **MA-6 :** `Ajouter du matériel`
 
