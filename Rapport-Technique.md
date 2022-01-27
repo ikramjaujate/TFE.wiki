@@ -105,5 +105,6 @@ Dans le but de visualiser l'avancement du projet, ici vous pouvez retrouver les 
 
       > Au niveau du déploiement automatique, [ici](https://github.com/ikramjaujate/TFE/wiki/Intégration-et-déploiement-continu) vous trouverez le détails à propos de celui-ci. 
 
+   - [ ] Mise en place de la DB
    - [ ] Implémentation des US
    - [ ] Sécurité et GDPR  
