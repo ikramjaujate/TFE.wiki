@@ -57,6 +57,8 @@ Cette méthodologie de travail permet donc de ne pas définir certaines user sto
 - [ ] [Gestion Devis](https://github.com/ikramjaujate/TFE/wiki/Gestion-factures)
 - [ ] [Gestion Stock](https://github.com/ikramjaujate/TFE/wiki/Gestion-factures)
 
+Au niveau des réunions avec le client, [ici](https://github.com/ikramjaujate/TFE/wiki/Reunions) vous trouverez le détails de ces dernières.
+
 ## Planification
 
 Étant donné que la réalisation du TFE devra se faire en même temps que le stage, j'ai décidé de planifier la répartition du travail sur les prochaines semaines comme suit : 
