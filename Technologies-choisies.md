@@ -39,7 +39,7 @@ Comme pour le frontend, le choix du backend est également essentiel. Dans ce ca
 
 Mon choix pour la base de données est `PostgreSQL` pour plusieurs raisons.
 
-1. Puisque que les données doivent être **ordonnées** et **structurées** et que des **relations** doivent exister entre les différentes données, il est essentiel d'utiliser une base de données SQL afin de garantir l'organisation de ces dernières.
+1. Puisque les données doivent être **ordonnées** et **structurées** et que des **relations** doivent exister entre les différentes données, il est essentiel d'utiliser une base de données SQL afin de garantir l'organisation de ces dernières.
 
 2. PostgreSQL utilise le **langage SQL**, qui est le langage le plus utilisé pour les bases de données relationnelles.
 
