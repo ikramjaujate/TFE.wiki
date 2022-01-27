@@ -83,9 +83,30 @@ Si le matériel est déjà utilisé par un autre projet, une liste déroulante s
 
 > En tant qu’utilisateur je souhaite pouvoir ajouter du matériel à un projet afin de l'associer à un projet en spécifique.
 
+#### 📤 API 
+
+Voici un exemple de l'API pour cette US : 
+
+```json
+method  : POST
+url     : /api/material
+body    :
+{
+    "name": "...designation...",
+    "price_HT": 0,
+    "note": "...note..."
+}
+```
+Ajout de toutes les informations concernant le nouveau matériel dans la base de données
+
+> ⏲ En attendant les données, un spinner est affiché.
+
+✅ Si la requête est correcte, alors un message de validation sera affiché en haut à droite de la page indiquant que l'utilisateur a correctement été ajouté <br/>
+❌ Si la requête est erronée, la nouvelle donnée ne sera pas ajoutée dans la base de données et un [[message d'erreur|]] sera affiché en haut à droite de l'écran.
+
 #### ⚠️ Points d'attention 
 
-Un matériel peut être attribué à un projet si celui-ci a le statut 'Accepted' ou 'In Progress'.
+Un matériel peut être attribué à un projet si celui-ci a le statut `Accepted` ou `In Progress`.
 En outre, dans le cas où un matériel est déjà attribué et qu'il n'y a plus d'unités disponibles, il ne peut pas être ajouté au nouveau projet.
 
 ### **MA-5 :** `Désaffecter un matériau d'un projet`
