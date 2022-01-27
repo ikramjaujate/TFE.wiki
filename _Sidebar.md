@@ -19,5 +19,9 @@
 * <a href="https://github.com/ikramjaujate/TFE/wiki/Méthodologie-Choisie"> Méthodologie choisie</a>
 * <a href="https://github.com/ikramjaujate/TFE/wiki/Technologies-choisies"> Technologies</a>
 
+### Intégration et déploiement continu
+
+* <a href="https://github.com/ikramjaujate/TFE/wiki/Intégration-et-déploiement-continu"> Intégration et déploiement continu </a>
+
 ### Rapport technique
 * <a href="https://github.com/ikramjaujate/TFE/wiki/Rapport-Technique"> Rapport pour la défense technique</a>
