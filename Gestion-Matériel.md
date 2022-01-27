@@ -7,15 +7,21 @@ Un matériel sera associé à un ou plusieurs projets, en fonction du nombre d'u
 
 ### Différents états
 
-Un matériel peut avoir plusieurs états :
+Un matériel peut prendre plusieurs états :
 
-Available ✅ : Matériel disponible et non utilisé dans un projet
+`Available` ✅  
 
-Warning ⚠️ : Matériel disponible en plusieurs unités mais déjà utilisé par un ou plusieurs projets
+> Matériel disponible et non utilisé dans un projet
 
-Unavailable ❌ : Matériel non disponible
+`Warning` ⚠️ 
 
-> Si l'entreprise dispose de plusieurs unités pour un matériel spécifique, celui-ci apparaîtra toujours comme disponible mais avec un symbole d'attention.
+> Matériel disponible en plusieurs unités mais déjà utilisé par un ou plusieurs projets
+
+`Unavailable` ❌ 
+
+> Matériel non disponible
+
+Si l'entreprise dispose de plusieurs unités pour un matériel spécifique, celui-ci apparaîtra toujours comme disponible mais avec un symbole d'attention.
 
 ### **MA-1 :** `Consulter la liste de matériel disponible`
 
