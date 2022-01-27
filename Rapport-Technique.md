@@ -51,11 +51,13 @@ Pour l’organisation des tâches à effectuer pour chaque sprint, j’utilisera
 
 ### User stories détaillées 
 
-- [ ] [Gestion des clients](https://github.com/ikramjaujate/TFE/wiki/Gestion-Clients)
-- [ ] [Gestion des Projets](https://github.com/ikramjaujate/TFE/wiki/Gestion-des-projets)
-- [ ] [Gestion du Matériel](https://github.com/ikramjaujate/TFE/wiki/Gestion-Matériel)
-- [ ] [Gestion du personnel](https://github.com/ikramjaujate/TFE/wiki/Gestion-du-personnel)
-- [ ] [Gestion des factures](https://github.com/ikramjaujate/TFE/wiki/Gestion-factures)
+- [X] [Gestion des clients](https://github.com/ikramjaujate/TFE/wiki/Gestion-Clients)
+- [X] [Gestion des Projets](https://github.com/ikramjaujate/TFE/wiki/Gestion-des-projets)
+- [X] [Gestion du Matériel](https://github.com/ikramjaujate/TFE/wiki/Gestion-Matériel)
+- [X] [Gestion du personnel](https://github.com/ikramjaujate/TFE/wiki/Gestion-du-personnel)
+- [ ] [Gestion Devis](https://github.com/ikramjaujate/TFE/wiki/Gestion-factures)
+- [ ] [Gestion Stock](https://github.com/ikramjaujate/TFE/wiki/Gestion-factures)
+
 
 ## Planification
 
