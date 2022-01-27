@@ -102,6 +102,6 @@ Dans le but de visualiser l'avancement du projet, ici vous pouvez retrouver les 
    - [ ] Mise en place du backend
    - [ ] Mise en place du frontend
    - [X] Mise en place déploiement automatique
-      > > Au niveau du déploiement automatique, [ici](https://github.com/ikramjaujate/TFE/wiki/Déploiment-automatique) vous trouverez le détails à propos de celui-ci. 
+      > Au niveau du déploiement automatique, [ici](https://github.com/ikramjaujate/TFE/wiki/Déploiment-automatique) vous trouverez le détails à propos de celui-ci. 
    - [ ] Implémentation des US
    - [ ] Sécurité et GDPR  
