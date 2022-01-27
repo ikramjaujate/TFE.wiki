@@ -66,7 +66,7 @@ J'ai décidé de travailler avec le gitflow par branche qui me permettra d'avoir
 
 Étant donné que la réalisation du TFE devra se faire en même temps que le stage, j'ai décidé de planifier la répartition du travail sur les prochaines semaines comme suit : 
 
-![Planning pour les semaines qui viennent](https://github.com/ikramjaujate/TFE/blob/main/PlanificationTFE.png)
+![Planning pour les semaines qui viennent](https://github.com/ikramjaujate/TFE/blob/main/docs/PlanificationTFE.png)
 
 Nous pouvons voir sur ce planning que les samedis et dimanches n'apparaissent pas et ce pour le simple fait mon but est de consacrer 8 heures au total chaque weekend.
 
@@ -101,6 +101,7 @@ Dans le but de visualiser l'avancement du projet, ici vous pouvez retrouver les 
    - [ ] Schéma DB
    - [ ] Mise en place du backend
    - [ ] Mise en place du frontend
-   - [ ] Mise en place déploiement   
+   - [X] Mise en place déploiement automatique
+      > > Au niveau du déploiement automatique, [ici](https://github.com/ikramjaujate/TFE/wiki/Déploiment-automatique) vous trouverez le détails à propos de celui-ci. 
    - [ ] Implémentation des US
    - [ ] Sécurité et GDPR  
