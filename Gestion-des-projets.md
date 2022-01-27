@@ -60,9 +60,13 @@ Dans le tableau, l'utilisateur peut distinguer si le projet est associé une per
 
 Le tableau doit contenir un système de pagination. L'utilisateur doit pouvoir afficher entre 10/20 éléments par page.
 
+
 #### 🔓 Critères de validation 
 
-
+- [ ] L'utilisateur peut consulter la table reprenant tous les projets 
+- [ ] Chaque ligne ne correspond qu'un seul projet
+- [ ] Si aucun projet n'existe, l'utilisateur verra un message indiquant qu'aucun client n'a été trouvé
+- [ ] Les projets en cours seront les premiers visibles
 
 #### ⚠️ Points d'attention 
 
@@ -101,6 +105,11 @@ Les critères pour le trie des projets sont :
 #### 🔐 : ADMIN, SEC 
 
 > En tant qu’utilisateur je souhaite pouvoir ajouter un nouveau projet afin de faire croître ma liste de projets et de garder toutes ses informations dans mon système.
+
+#### 🔓 Critères de validation 
+
+- [ ] L'utilisateur peut ajouter un nouveau projet 
+
 
 #### ⚠️ Points d'attention 
 
