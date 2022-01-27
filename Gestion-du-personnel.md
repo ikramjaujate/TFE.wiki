@@ -111,6 +111,11 @@ Récupération de toutes les informations personnelles sur tous le personnel dis
 ✅ Si la requête est correcte, alors un message de validation sera affiché en haut à droite de la page indiquant que l'employé a correctement été ajouté <br/>
 ❌ Si la requête est erronée, la nouvelle donnée ne sera pas ajoutée dans la base de données et un [[message d'erreur|]] sera affiché en haut à droite de l'écran.
 
+#### 🔓 Critères de validation 
+
+- [ ] L'utilisateur peut ajouter un nouveau matériel 
+- [ ] Un matériel ne peut pas être ajouté si celui-ci existe déjà dans la base des données
+
 ### **PE-3 :** `Modification d'un employé`
 
 #### 🔐 : ADMIN, SEC 
