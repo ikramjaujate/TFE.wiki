@@ -15,6 +15,4 @@ Lorsqu'une modification, quelle qu'en soit la raison, a été effectuée, une **
 
 ❌ Si l'une des étapes ci-dessous ne s'effectuent pas comme attendu, alors le déploiement n'a pas lieu.
 
-
-
-
+![DevOps](https://github.com/ikramjaujate/TFE/blob/main/docs/images/Devops.png)
