@@ -155,7 +155,7 @@ Dans le cas où un employé est affecté à un projet dont l'état est `In Progr
 
 > En tant qu’utilisateur je souhaite pouvoir trier le personnel disponible sur base de certains critères afin de retrouver les clients plus facilement. 
 
-⚠️ **Les routes API sont susceptibles d'être modifiées au cours de l'implémentation du projet. **
+⚠️ **Les routes API sont susceptibles d'être modifiées au cours de l'implémentation du projet.** 
 
 
 
