@@ -48,6 +48,15 @@ L'avantage de cette méthode est que, en cas d'erreurs et non validation des tâ
 
 Pour l’organisation des tâches à effectuer pour chaque sprint, j’utiliserai l’outil Trello. Cet outil me permettra de diviser les tâches à effectuer pour chaque sprint, ce qui facilitera la visualisation de l’avancement du projet. 
 
+
+### User stories détaillées 
+
+- [ ] [Gestion des clients](https://github.com/ikramjaujate/TFE/wiki/Gestion-Clients)
+- [ ] [Gestion des Projets](https://github.com/ikramjaujate/TFE/wiki/Gestion-des-projets)
+- [ ] [Gestion du Matériel](https://github.com/ikramjaujate/TFE/wiki/Gestion-Matériel)
+- [ ] [Gestion du personnel](https://github.com/ikramjaujate/TFE/wiki/Gestion-du-personnel)
+- [ ] [Gestion des factures](https://github.com/ikramjaujate/TFE/wiki/Gestion-factures)
+
 ## Planification
 
 Étant donné que la réalisation du TFE devra se faire en même temps que le stage, j'ai décidé de planifier la répartition du travail sur les prochaines semaines comme suit : 
