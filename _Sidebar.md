@@ -13,6 +13,7 @@
 * <a href="https://github.com/ikramjaujate/TFE/wiki/Gestion-des-projets"> Gestion des Projets </a>
 * <a href="https://github.com/ikramjaujate/TFE/wiki/Gestion-Matériel"> Gestion du Matériel </a>
 * <a href="https://github.com/ikramjaujate/TFE/wiki/Gestion-du-personnel"> Gestion du personnel </a>
+* <a href="https://github.com/ikramjaujate/TFE/wiki/Gestion-devis"> Gestion des devis </a>
 * <a href="https://github.com/ikramjaujate/TFE/wiki/Gestion-factures"> Gestion des factures </a>
 
 ### Choix
