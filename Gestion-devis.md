@@ -55,7 +55,15 @@ Si aucun client ne se trouve dans la base de données, un message indique qu'auc
 
 ⏲ En attendant que les données chargent , un spinner est affiché.
 
-### **DE-2 :** `Consulter les devis appartenant à un projet`
+### **DE-2 :** `Générer un devis`
+
+#### 🔐 : ADMIN, SEC 
+
+> En tant qu’utilisateur je souhaite pouvoir générer un nouveau devis pour un projet afin d'officialiser les propositions émises au client.
+
+⚠️ **Les routes API sont susceptibles d'être modifiées au cours de l'implémentation du projet.**
+
+### **DE-3 :** `Consulter les devis appartenant à un projet`
 
 #### 🔐 : ADMIN, SEC 
 
@@ -75,19 +83,19 @@ L'utilisateur pourra voir un aperçu du devis sous format PDF.
 
 > ⏲ En attendant les données, un spinner est affiché.
 
-### **DE-3 :** `Envoyer devis par mail`
+### **DE-4 :** `Envoyer devis par mail`
 
 #### 🔐 : ADMIN, SEC 
 
 > En tant qu’utilisateur je souhaite pouvoir envoyer un devis sous forme PDF par mail au client afin de mettre au courant un client les tarifs du projet demandé par ce dernier.
 
-### **DE-4 :** `Recherche un devis`
+### **DE-5 :** `Recherche un devis`
 
 #### 🔐 : ADMIN, SEC 
 
 > En tant qu’utilisateur je souhaite pouvoir rechercher un devis sur base de certains critères afin de la retrouver facilement.
 
-### **DE-5 :** `Trier la liste des devis`
+### **DE-6 :** `Trier la liste des devis`
 
 #### 🔐 : ADMIN, SEC 
 
