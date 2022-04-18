@@ -5,11 +5,12 @@ Un projet englobe toute activité réalisée par les employés de l'entreprise e
 ## Différents états
 
 Un projet peut avoir plusieurs états : 
-   - Pre-sale ⏮ : Création d'un devis
-   - Accepted 🆗 : Devis accepté ET signé par un client
-   - In Progress ⏳: En cours de travaux
-   - Done ✅: Travail terminé ET facturation 
-   - Closed 🔒 : Facture payé par le client
+   - **PRE-SALE** ⏮ : Création d'un devis
+   - **ACCEPTED** 🆗 : Devis accepté ET signé par un client
+   - **IN PROGRESS** ⏳: En cours de travaux
+   - **DONE** ✅: Projet terminé ET facturation 
+   - **CLOSED** 🔒 : Facture payé par le client
+   - **CANCELED** ❌ : Le projet est annulé
 
 ## Flow des événements
 
