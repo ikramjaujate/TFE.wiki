@@ -14,7 +14,7 @@ Le développeur ayant conçu l'application, il doit pouvoir avoir accès `sans r
 
 ### Administrateur
 
-Le rôle d'administrateur permet également de gérer l'ensemble des fonctionnalités de l'application hormis le fait de créer d'autres administrateurs. Ce rôle sera donc attribué au.x gérant.s de la société.
+Le rôle d'administrateur permet également de gérer l'ensemble des fonctionnalités de l'application hormis le fait de créer d'autres développeur. Ce rôle sera donc attribué au.x gérant.s de la société.
 
 ### Secrétaire
 
