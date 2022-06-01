@@ -4,39 +4,44 @@ Un client englobe l'ensemble des personnes physiques avec ou sans numéro de TVA
  
 ## Fonctionnalités sous forme de User Stories
 
-### **CLI-1 :** `Consultation client`
+### **CLI-1 :** `Consultation des clients`
 
 #### 🔐 : ADMIN, SEC 
 
-> En tant qu’utilisateur je souhaite pouvoir consulter la liste des clients actuels sous forme d’une tableau afin de pouvoir rapidement consulter les informations de ceux-ci. 
+> En tant qu’utilisateur, je souhaite pouvoir consulter la liste des clients actuels (actifs ou non) sous forme d’un tableau afin de pouvoir rapidement consulter les informations de ceux-ci. 
 
-#### 📌 Preconditions 
+#### 📌 Préconditions 
 
-- **Technical:**
-  - La table `Person` doit exister dans la DB.
-  - La table `Company` doit exister dans la DB.
+- **Technique:**
+  - La table `Person` ET `Company` doivent exister dans la DB.
   - La table `Address` doit exister dans la DB.
+  - La table `Country` doit exister dans la DB.
 
 - **Logique:**
   - /
 
 #### 📋 Détail 
 
-L'onglet Client redirige l'utilisateur vers cette page. Celle-ci reprend  l'ensemble des clients récupérés depuis la base de données (voir requête API) sous forme d'un tableau. Ce tableau affichera les informations suivante : 
+L'onglet **Client** redirige l'utilisateur vers cette page. Celle-ci reprend l'ensemble des clients récupérés depuis la base de données (voir requête API) sous forme d'un tableau. Ce tableau affichera les informations suivantes : 
 
+- 👤 / 🏢 (type of client)
 - `DisplayName`
 - `E-mail`
 - `Phone`
-- `TVA number`
+- `VAT number`
+- `Locality, postal code & country`
 
 Dans le tableau, l'utilisateur peut distinguer si le client est une personne physique ou une société.
-Le tableau doit contenir un système de pagination. L'utilisateur doit pouvoir afficher entre 10/20 éléments par page.
+Le tableau doit contenir un système de pagination permettant à l'utilisateur de choisir le nombre d'éléments pouvant être affiché par page. Par défaut, le nombre est de 20.
 
 #### 🔓 Critères de validation 
 
-- [ ] L'utilisateur peut consulter la table reprenant tous les clients 
-- [ ] Chaque ligne ne correspond qu'un un seul client
-- [ ] Si aucun client n'existe, l'utilisateur verra un message indiquant qu'aucun client n'a été trouvé
+- [X] L'utilisateur peut consulter la table reprenant tous les clients.
+- [X] Par défaut, l'utilisateur ne verra afficher que les clients actuellement **ACTIFS**. 
+- [X] L'affichage des clients non-actifs se fera par le biais d'un bouton.
+- [X] Un client non-actif sera barré.    
+- [X] Chaque ligne ne correspond qu'à un seul client.
+- [X] Si aucun client n'existe, l'utilisateur verra un message indiquant qu'aucun client n'a été trouvé.
 
 #### 📤 API 
 
@@ -44,23 +49,23 @@ Voici un exemple de l'API pour cette US :
 
 ```json
 method  : GET
-url     : /api/client?show=0-10
+url     : /api/clients?show=0-20
 ```
 
-Récupération de toutes les informations personnelles sur tous les clients disponibles dans la base de données
+Récupération de toutes les informations personnelles sur tous les clients disponibles dans la base de données.
 
-> ⏲ En attendant les données, un spinner est affiché.
+> ⏲  En attendant les données, un spinner est affiché.
 
-✅ Si la requête est correcte, alors les données seront affichés<br/>
+✅ Si la requête est correcte, alors les données seront affichées<br/>
 ❌ Si la requête est erronée, alors un [[message d'erreur|]] sera affiché en haut à droite de l'écran.
 
-S'il existe plus de 10 clients, des petites flèches en dessous du tableau permettent de charger les 10 clients suivants.
+S'il en existe plus de 20 clients, des flèches en dessous du tableau permettent de charger les 20 clients suivants.
 
 #### ⚠️ Points d'attention 
 
 Si aucun client ne se trouve dans la base de données, un message indique qu'aucun client n'a été trouvé.
 
-⏲ En attendant que les données chargent , un spinner est affiché.
+⏲  En attendant que les données chargent, un spinner est affiché.
 
 ### **CLI-2 :** `Ajouter client`
 
