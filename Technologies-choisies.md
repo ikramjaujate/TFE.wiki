@@ -60,8 +60,8 @@ Comme vous pouvez le constater, Caddy intègre le protocole HTTPS **configuré p
 
 ### Autres 
 
-- Un **ORM** (Object-Relational Mappig) est un mécanisme permettant l’in- terfaçage/le mappage entre un backend et une base de données. Il s’im- plémente généralement à l’aide d’un package et inclut un grand nombre de fonctionnalités avancées.
+- Un **ORM** (Object-Relational Mappig) est un mécanisme permettant l’interfaçage/le mappage entre un backend et une base de données. Il s’im- plémente généralement à l’aide d’un package et inclut un grand nombre de fonctionnalités avancées.
 
-- **Swagger** : Permet d’autogénérer en grande partie la documen- tation sur base de mes endpoints et il est open-source
+- **Swagger** : Permet d’autogénérer en grande partie la documentation sur base de mes endpoints et il est open-source
 
 - **Linter** : Dans le but d’éviter au maximum des erreurs de syntaxe, l'utilisation d'un Linter est nécessaire
