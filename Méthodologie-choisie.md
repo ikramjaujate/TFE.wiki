@@ -1,4 +1,4 @@
-### User Stories
+### Analyse des besoins avec le client
 
 Un travail de cette envergure nécessite une bonne analyse ainsi qu’une bonne communication entre le client et le développeur. Le premier contact fut téléphonique et a permis de définir ensemble le cadre du projet. Il s’en est suivi un échange de mails définissant les prochains rendez-vous techniques.
 Dans un premier temps, nous avons discuté ensemble afin d’identifier les différentes fonctionna- lités indispensables aux core business de l’entreprise. Les fonctionnalités étaient de grande ampleur, il a été nécessaire de les fractionner en petits blocs logiques et structurels.
