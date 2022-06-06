@@ -15,7 +15,6 @@
 * <a href="https://github.com/ikramjaujate/TFE/wiki/Gestion-du-personnel"> Gestion du personnel </a>
 * <a href="https://github.com/ikramjaujate/TFE/wiki/Gestion-devis"> Gestion des devis </a>
 * <a href="https://github.com/ikramjaujate/TFE/wiki/Gestion-factures"> Gestion des factures </a>
-
 * <a href="https://github.com/ikramjaujate/TFE/wiki/Récapitulatif-ordre-de-priorité-US"> Récapitulatif-ordre-de-priorité-US </a>
 
 ### Choix
