@@ -1,23 +1,35 @@
+### User Stories
+
+Un travail de cette envergure nécessite une bonne analyse ainsi qu’une bonne communication entre le client et le développeur. Le premier contact fut téléphonique et a permis de définir ensemble le cadre du projet. Il s’en est suivi un échange de mails définissant les prochains rendez-vous techniques.
+Dans un premier temps, nous avons discuté ensemble afin d’identifier les différentes fonctionna- lités indispensables aux core business de l’entreprise. Les fonctionnalités étaient de grande ampleur, il a été nécessaire de les fractionner en petits blocs logiques et structurels.
+
+Ensuite, ces différents blocs ont été triés par ordre de priorité fonctionnelle sans pour autant les détailler.
+
+Pour finir, chaque bloc a été transformé en une user story pour ensuite être validé auprès du client et, si validé, implémenté dans l’application. L’avantage de transformer ces blocs en user stories est d’avoir une structure claire et définie de l’ensemble de sous-éléments et étapes nécessaires au développement de la fonctionnalité. 
+
 ### Choix de la méthodologie de travail
 
-Vu la quantité de travail et de tâches techniques à accomplir, la méthodologie que j’ai choisie pour la réalisation de ce projet est méthodologie Agile. 
+Vu l’envergure du projet et des tâches techniques à accomplir, l’approche sélectionnée pour la réalisation de ce projet est une organisation en mode Agile. 
 
-> Spécifiquement j'ai décidé de travailler avec la méthode Scrum avec son organisation en sprints
+> Plus spécifiquement, j’ai décidé de travailler avec le cadre de travail Scrum et son organisation en sprints.
 
-Tout d'abord, j'ai pu définir avec le client les `principales fonctionnalités` à intégrer dans le projet. Ces fonctionnalités sont classées par **ordre de priorité** et ainsi que d'un **délai approximatif** qui correspond à une estimation du temps que je pense consacrer pour chacune des fonctionnalités. 
 
-En outre, les principales fonctionnalités contenues dans le projet sont détaillées. S'agissant d'un projet de grande envergure, chacune des principales fonctionnalités a été divisée en petites user stories qui me permettront d'avoir un produit livrable au client à la fin de chaque sprint.
+Tout d’abord, j’ai pu définir avec le client les principales fonctionnalités à intégrer dans le projet. Le but étant de délivrer ces fonctionnalités petit à petit, elles ont été classifiées par ordre d’importance et ensuite détaillées avant d’être divisées en plus petites fonctionnalités appelées user stories. Cette façon de travailler permet de délivrer un produit au client en chaque fin de sprint, c’est-à-dire environ toutes les deux semaines.
+
+À la fin de chaque sprint, un délivrable correspondant aux tâches/user stories effectuées est présenté au client. Ce dernier doit alors vérifier et valider les différentes tâches effectuées.
+
+L’avantage de cette organisation est que, en cas d’erreurs et/ou non-validation des tâches de la part du client, ces dernières pourront être revues et corrigées pour le prochain sprint.
+
 
 > Les sprints auront une durée d’environ 2 semaines.
 
-À la fin de chaque sprint, un livrable correspondant aux tâches / user stories effectuées lors du sprint devra être présenté au client, et ce dernier devra donc vérifier et valider ces différentes tâches.
-
-> Pour chaque sprint, avec le client nous avons décidé de détailler et de mettre en oeuvre de 4 à 5 user stories 
-
-Cette vérification se fera à la fin de chaque sprint et me permettra de ne pas définir certaines user stories qui ne seront peut-être jamais mises en place.
-
-L'avantage de cette méthode est que, en cas d'erreurs et non validation des tâches de la part du client, ces dernières pourront être revues et corrigées pour le prochain sprint.
 
 ![Scrum](https://miro.medium.com/max/2000/1*oHRJUR1OMrlsbjrddff0MA.png)
 
-Pour l’organisation des tâches à effectuer pour chaque sprint, j’utiliserai l’outil Trello. Cet outil me permettra de diviser les tâches à effectuer pour chaque sprint, ce qui facilitera la visualisation de l’avancement du projet. 
+
+Afin d'optimiser les tâches à effectuer pour chaque sprint, voici les outils utilisés : 
+```
+— Git & Github : Outil de versioning et centralisation du code source.
+— Trello : Tableau permettant d’organiser les différentes tâches et user stories de manière optimale. — Clockify2 : Outil de suivi des heures travaillées sur le projet.
+— SqlDBM : Outil permettant la création de mon schéma de base de données.
+```
